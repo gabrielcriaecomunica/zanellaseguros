@@ -32,8 +32,7 @@ npm run start
 
 1. Razão social completa e CNPJ ([content/empresa.ts](content/empresa.ts))
 2. Número de registro na SUSEP ([content/empresa.ts](content/empresa.ts))
-3. Horário de atendimento do escritório ([content/empresa.ts](content/empresa.ts))
-4. Encarregado pelo tratamento de dados / DPO, se houver ([app/politica-de-privacidade/page.tsx](app/politica-de-privacidade/page.tsx))
-5. Três depoimentos reais de clientes com nome e cidade/segmento ([content/empresa.ts](content/empresa.ts))
-6. Detalhamento comercial de Vida em Grupo e Saúde Empresarial ([app/empresas/page.tsx](app/empresas/page.tsx))
-7. Autorização formal e logotipos de clientes empresariais, caso desejem exibir ([app/empresas/page.tsx](app/empresas/page.tsx))
+3. Encarregado pelo tratamento de dados / DPO, se houver ([app/politica-de-privacidade/page.tsx](app/politica-de-privacidade/page.tsx))
+4. Três depoimentos reais de clientes com nome e cidade/segmento ([content/empresa.ts](content/empresa.ts))
+5. Detalhamento comercial de Vida em Grupo e Saúde Empresarial ([app/empresas/page.tsx](app/empresas/page.tsx))
+6. Autorização formal e logotipos de clientes empresariais, caso desejem exibir ([app/empresas/page.tsx](app/empresas/page.tsx))

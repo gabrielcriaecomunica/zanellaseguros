@@ -1,5 +1,5 @@
 import React from "react";
-import { ExternalLink, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, ExternalLink, MapPin, MessageCircle, Phone } from "lucide-react";
 import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 
@@ -74,6 +74,23 @@ export function LocalizacaoSection() {
                     >
                       {EMPRESA.whatsappDisplay}
                     </a>
+                  </div>
+                </li>
+
+                <li className="flex items-start gap-3">
+                  <Clock
+                    className="mt-0.5 h-5 w-5 shrink-0 text-verde-profundo"
+                    strokeWidth={1.75}
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <p className="font-semibold text-verde-profundo">
+                      Horário de funcionamento
+                    </p>
+                    <p>{EMPRESA.horarioResumo}</p>
+                    <p className="text-xs text-texto-suave">
+                      {EMPRESA.horarioFimDeSemana}
+                    </p>
                   </div>
                 </li>
               </ul>

@@ -125,9 +125,12 @@ export default function ContatoPage() {
                   />
                   <div>
                     <p className="font-semibold text-verde-profundo">
-                      Horário de atendimento
+                      Horário de funcionamento
                     </p>
-                    <p>{EMPRESA.horarioAtendimento}</p>
+                    <p>{EMPRESA.horarioResumo}</p>
+                    <p className="text-xs text-texto-suave">
+                      {EMPRESA.horarioFimDeSemana}
+                    </p>
                   </div>
                 </li>
               </ul>

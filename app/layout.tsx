@@ -70,7 +70,7 @@ export default function RootLayout({
       postalCode: EMPRESA.endereco.cep,
       addressCountry: "BR",
     },
-    openingHours: EMPRESA.horarioAtendimento,
+    openingHours: EMPRESA.horarioSchema,
     sameAs: [EMPRESA.redes.instagram, EMPRESA.redes.facebook],
   };
 

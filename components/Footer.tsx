@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
 import { CopyrightYear } from "@/components/CopyrightYear";
 
@@ -146,6 +146,18 @@ export function Footer() {
                   aria-hidden="true"
                 />
                 <span>{EMPRESA.endereco.completo}</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Clock
+                  className="mt-0.5 h-4 w-4 shrink-0 text-dourado-areia"
+                  aria-hidden="true"
+                />
+                <div>
+                  <p>{EMPRESA.horarioResumo}</p>
+                  <p className="text-xs text-creme/75">
+                    {EMPRESA.horarioFimDeSemana}
+                  </p>
+                </div>
               </li>
             </ul>
 

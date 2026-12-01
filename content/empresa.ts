@@ -26,7 +26,11 @@ export const EMPRESA = {
     mapsLink:
       "https://www.google.com/maps/search/?api=1&query=Zanella+Seguros,+Av.+Get%C3%BAlio+Vargas,+193,+Sala+07,+Vila+Oper%C3%A1ria,+Itaja%C3%AD,+SC,+88303-220",
   },
-  horarioAtendimento: "[CONFIRMAR HORÁRIO DE ATENDIMENTO COM A ZANELLA]",
+  horarioAtendimento:
+    "Segunda a sexta-feira, das 08:00 às 18:00 (sábado e domingo: fechado)",
+  horarioResumo: "Segunda a sexta-feira: 08:00 às 18:00",
+  horarioFimDeSemana: "Sábado e domingo: fechado",
+  horarioSchema: "Mo-Fr 08:00-18:00",
   redes: {
     instagram: "https://www.instagram.com/zanellaseguros",
     instagramLabel: "@zanellaseguros",
