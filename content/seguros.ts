@@ -259,44 +259,49 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     perfilLabel: "Para você e sua família",
     icone: "heart-pulse",
     resumoCard:
-      "Acesso a redes médicas e hospitalares com orientação clara para pessoas, famílias e empresas.",
+      "Liberdade para escolher médicos, clínicas e hospitais por rede referenciada ou reembolso.",
     aberturaCotidiano:
-      "Escolher um plano ou Seguro Saúde envolve muitas siglas, regras de reembolso, redes credenciadas e coparticipações. Quando você busca cuidado médico para si, para sua família ou para sua equipe, o que mais importa é saber exatamente onde e como será atendido.",
+      "Quando você precisa de um médico ou especialista de confiança, nem sempre quer ficar limitado apenas a uma lista fechada. É exatamente aí que o Seguro Saúde se diferencia do plano de saúde tradicional: ele oferece a liberdade de escolher profissionais, clínicas, hospitais e laboratórios fora da rede referenciada, com reembolso conforme a tabela e as condições contratadas.",
     subtitulo:
-      "Apoio consultivo para comparar redes, abrangência regional ou nacional e formatos empresariais ou por adesão.",
+      "Mais autonomia no cuidado com a saúde: além da rede referenciada, você conta com a opção de livre escolha de profissionais pelo sistema de reembolso.",
     paraQuem: [
-      "Famílias que buscam previsibilidade e boa rede de atendimento médico e hospitalar na região e em viagens.",
-      "Empresas que desejam oferecer cuidado em saúde como benefício valorizado pelos colaboradores.",
-      "Profissionais liberais e pessoas jurídicas que avaliam opções empresariais a partir do CNPJ.",
-      "Quem já possui um plano e quer entender se existe alternativa mais adequada ao seu momento.",
+      "Famílias que valorizam poder consultar com seus médicos de confiança e ter acesso à rede hospitalar de referência.",
+      "Empresas que desejam oferecer um benefício diferenciado em saúde com mais flexibilidade de atendimento para sócios e colaboradores.",
+      "Profissionais liberais e pessoas jurídicas (CNPJ) que buscam opções com abrangência regional ou nacional.",
+      "Quem já tem um plano de saúde tradicional e quer entender se a livre escolha com reembolso faz mais sentido para a sua rotina.",
     ],
     oQueProtege: [
-      "Acesso a consultas, exames, internações e procedimentos médicos previstos no rol de cobertura e nas condições do produto contratado.",
-      "Opções com abrangência regional ou nacional, em acomodação enfermaria ou apartamento.",
-      "Modalidades com ou sem coparticipação e opções de reembolso, conforme o plano e a operadora ou seguradora.",
-      "Possibilidade de contratação familiar ou empresarial, respeitando regras de elegibilidade e carência vigentes.",
+      "Atendimento em consultas, exames, internações e procedimentos médicos previstos nas condições contratadas.",
+      "Rede referenciada de clínicas, laboratórios e hospitais credenciados pela seguradora.",
+      "Sistema de livre escolha com reembolso: você escolhe o profissional de preferência, realiza o pagamento e recebe o reembolso conforme a tabela do produto contratado.",
+      "Opções com abrangência regional ou nacional, diferentes padrões de acomodação e alternativas com ou sem coparticipação, conforme a seguradora.",
     ],
     ressalvaCoberturas: RESSALVA_PADRAO,
     porqueCorretora: [
-      "Mapeamos hospitais, clínicas e médicos de preferência antes de indicar alternativas.",
-      "Explicamos de forma transparente carências, coparticipação, reajustes e regras de portabilidade.",
-      "Auxiliamos empresas e famílias tanto na contratação quanto na gestão cadastral ao longo do contrato.",
+      "Explicamos na prática a diferença entre Plano de Saúde e Seguro Saúde para que você escolha com consciência.",
+      "Mapeamos os hospitais de referência, os limites de reembolso e a tabela de cada seguradora antes da contratação.",
+      "Acompanhamos empresas e famílias na escolha da apólice e na gestão cadastral durante a vigência.",
     ],
     faqs: [
       {
-        pergunta: "Qual a diferença prática entre plano com e sem coparticipação?",
+        pergunta: "Qual a diferença entre Plano de Saúde e Seguro Saúde?",
         resposta:
-          "No plano com coparticipação, a mensalidade tende a ser mais equilibrada e há uma participação financeira definida quando o beneficiário utiliza consultas ou exames. Analisamos a frequência de uso da sua família ou empresa antes de recomendar.",
+          "A grande diferença está na amplitude do contrato. No Seguro Saúde, você não fica limitado apenas à rede de profissionais, clínicas, hospitais e laboratórios imposta por uma operadora. Além da rede referenciada, o segurado tem a opção de livre escolha pelo sistema de reembolso: realiza o pagamento ao profissional e é reembolsado de acordo com a tabela e as condições contratadas.",
       },
       {
-        pergunta: "Empresas pequenas podem contratar Seguro Saúde?",
+        pergunta: "Como funciona o sistema de reembolso na prática?",
         resposta:
-          "Sim, existem opções empresariais para diferentes portes de CNPJ, variando o número mínimo de vidas e as condições conforme a operadora ou seguradora.",
+          "Quando você opta por um médico, clínica ou laboratório fora da rede referenciada, realiza o pagamento diretamente pelo atendimento e envia a documentação solicitada à seguradora. O reembolso ocorre dentro dos limites da tabela prevista na apólice contratada.",
       },
       {
-        pergunta: "Como saber se os hospitais de Itajaí e Balneário Camboriú estão na rede?",
+        pergunta: "O Seguro Saúde também conta com rede referenciada?",
         resposta:
-          "Antes de fechar qualquer proposta, conferimos com você a lista atualizada de hospitais, laboratórios e especialidades na região.",
+          "Sim. Além da livre escolha por reembolso, você pode utilizar clínicas, laboratórios e hospitais da rede referenciada da seguradora para atendimento direto, conforme o produto contratado.",
+      },
+      {
+        pergunta: "Empresas podem contratar Seguro Saúde para sócios e equipes?",
+        resposta:
+          "Sim. Existem opções empresariais a partir do CNPJ com critérios próprios de quantidade mínima de vidas, elegibilidade e limites de reembolso conforme cada seguradora.",
       },
     ],
     whatsappMensagem:
