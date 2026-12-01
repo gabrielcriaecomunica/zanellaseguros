@@ -431,46 +431,22 @@ export default function HomePage() {
             </h2>
           </RevealOnScroll>
 
-          <div className="mt-10 grid grid-cols-12 items-start gap-10">
-            <div className="col-span-7 space-y-5">
-              {EMPRESA.corretores.map((corretor, index) => (
-                <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
-                  <CorretorCard {...corretor} tone="white" />
-                </RevealOnScroll>
-              ))}
-            </div>
+          <div className="mt-10 grid grid-cols-2 gap-8">
+            {EMPRESA.corretores.map((corretor, index) => (
+              <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
+                <CorretorCard {...corretor} tone="white" />
+              </RevealOnScroll>
+            ))}
+          </div>
 
-            <div className="col-span-5 flex flex-col justify-between">
-              <ol className="relative space-y-5 border-l border-verde-profundo/20 pl-7">
-                {EMPRESA.linhaDoTempo
-                  .filter((marco) => marco.ano !== "2026")
-                  .map((marco, index) => (
-                    <li key={marco.ano} className="relative">
-                      <RevealOnScroll delayMs={index * 60}>
-                        <span
-                          aria-hidden="true"
-                          className="absolute -left-[35px] top-4 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-verde-profundo bg-creme"
-                        />
-                        <div className="rounded-xl border border-borda-sutil bg-branco px-5 py-4">
-                          <p className="text-base font-bold text-verde-profundo">
-                            {marco.ano} · {marco.titulo}
-                          </p>
-                        </div>
-                      </RevealOnScroll>
-                    </li>
-                  ))}
-              </ol>
-
-              <div className="mt-8 pl-7">
-                <Link
-                  href="/sobre"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-verde-profundo underline decoration-verde-profundo/40 underline-offset-4 hover:decoration-verde-profundo"
-                >
-                  <span>Conhecer nossa história completa</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
+          <div className="mt-10 flex justify-center">
+            <Link
+              href="/sobre"
+              className="inline-flex items-center gap-2 rounded-lg border border-verde-profundo/30 bg-branco px-6 py-3 text-sm font-semibold text-verde-profundo transition-colors hover:bg-verde-profundo hover:text-branco"
+            >
+              <span>Conhecer nossa história completa</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
