@@ -41,7 +41,8 @@ export interface ModalidadeSeguro {
   faqs: PerguntaFrequente[];
   whatsappMensagem: string;
   relacionadas: string[];
-  fotoPlaceholder: string;
+  heroImage: string;
+  heroImageAlt: string;
   destaqueLitoral?: string;
 }
 
@@ -136,8 +137,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Automóvel.",
     relacionadas: ["residencial", "vida", "viagem"],
-    fotoPlaceholder:
-      "[FOTO: carro estacionado em rua arborizada de cidade litorânea brasileira, luz natural do fim de tarde]",
+    heroImage: "/images/seguros/automovel.jpg",
+    heroImageAlt:
+      "Automóvel estacionado em avenida litorânea arborizada ao entardecer",
   },
   {
     slug: "residencial",
@@ -190,8 +192,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Residencial.",
     relacionadas: ["automovel", "condominio", "vida"],
-    fotoPlaceholder:
-      "[FOTO: sala de estar acolhedora de casa ou apartamento brasileiro com luz natural pela janela]",
+    heroImage: "/images/seguros/residencial.jpg",
+    heroImageAlt:
+      "Sala de estar brasileira iluminada pela luz natural com vista para jardim",
   },
   {
     slug: "vida",
@@ -244,8 +247,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro de Vida.",
     relacionadas: ["saude", "residencial", "empresarial"],
-    fotoPlaceholder:
-      "[FOTO: casal ou família brasileira caminhando em ambiente ao ar livre com luz natural]",
+    heroImage: "/images/seguros/vida.jpg",
+    heroImageAlt:
+      "Família brasileira caminhando junta em passarela no litoral ao entardecer",
   },
   {
     slug: "saude",
@@ -298,8 +302,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Saúde.",
     relacionadas: ["vida", "viagem", "empresarial"],
-    fotoPlaceholder:
-      "[FOTO: atendimento acolhedor entre profissional de saúde e paciente em consultório claro]",
+    heroImage: "/images/seguros/saude.jpg",
+    heroImageAlt:
+      "Atendimento acolhedor entre médica e paciente em consultório iluminado",
   },
   {
     slug: "viagem",
@@ -352,8 +357,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Viagem.",
     relacionadas: ["saude", "vida", "bike"],
-    fotoPlaceholder:
-      "[FOTO: viajante brasileiro organizando mala e passaporte em ambiente iluminado antes da viagem]",
+    heroImage: "/images/seguros/viagem.jpg",
+    heroImageAlt:
+      "Viajante brasileira com mala de bordo em saguão de aeroporto ao entardecer",
   },
   {
     slug: "bike",
@@ -404,8 +410,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Bike.",
     relacionadas: ["automovel", "vida", "viagem"],
-    fotoPlaceholder:
-      "[FOTO: ciclista pedalando em ciclovia litorânea brasileira ao amanhecer]",
+    heroImage: "/images/seguros/bike.jpg",
+    heroImageAlt:
+      "Ciclista pedalando em ciclovia litorânea brasileira ao amanhecer",
   },
   {
     slug: "empresarial",
@@ -458,8 +465,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Empresarial.",
     relacionadas: ["rc-profissional", "cyber-lgpd", "garantia"],
-    fotoPlaceholder:
-      "[FOTO: fachada ou interior organizado de empresa brasileira moderna em ambiente comercial]",
+    heroImage: "/images/seguros/empresarial.jpg",
+    heroImageAlt:
+      "Fachada comercial e escritório brasileiro contemporâneo iluminado pela manhã",
   },
   {
     slug: "condominio",
@@ -511,8 +519,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Condomínio.",
     relacionadas: ["empresarial", "residencial", "rc-profissional"],
-    fotoPlaceholder:
-      "[FOTO: edifício residencial ou comercial brasileiro bem cuidado próximo ao litoral]",
+    heroImage: "/images/seguros/condominio.jpg",
+    heroImageAlt:
+      "Edifício residencial brasileiro no litoral com área externa iluminada ao entardecer",
   },
   {
     slug: "rc-profissional",
@@ -564,8 +573,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Responsabilidade Civil Profissional.",
     relacionadas: ["empresarial", "cyber-lgpd", "vida"],
-    fotoPlaceholder:
-      "[FOTO: profissional brasileiro em escritório contemporâneo revisando documentos ou projeto]",
+    heroImage: "/images/seguros/rc-profissional.jpg",
+    heroImageAlt:
+      "Profissional brasileiro em estúdio revisando projetos e documentos técnicos",
   },
   {
     slug: "cyber-lgpd",
@@ -616,8 +626,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Cyber e LGPD.",
     relacionadas: ["empresarial", "rc-profissional", "garantia"],
-    fotoPlaceholder:
-      "[FOTO: equipe de empresa brasileira trabalhando com notebooks em escritório claro e organizado]",
+    heroImage: "/images/seguros/cyber-lgpd.jpg",
+    heroImageAlt:
+      "Profissionais brasileiros trabalhando em equipe com notebooks em escritório moderno",
   },
   {
     slug: "garantia",
@@ -668,8 +679,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Garantia.",
     relacionadas: ["empresarial", "rc-profissional", "consorcios"],
-    fotoPlaceholder:
-      "[FOTO: engenheiros ou gestores brasileiros analisando contrato e plantas em mesa de reunião]",
+    heroImage: "/images/empresas-reuniao-itajai.jpg",
+    heroImageAlt:
+      "Gestores e consultor analisando contratos empresariais em escritório com vista para o porto de Itajaí",
   },
   {
     slug: "nautico",
@@ -728,8 +740,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Náutico.",
     relacionadas: ["automovel", "residencial", "viagem"],
-    fotoPlaceholder:
-      "[FOTO REAL: marina de Itajaí ou Balneário Camboriú ao entardecer, com embarcações atracadas]",
+    heroImage: "/images/marina-itajai-entardecer.jpg",
+    heroImageAlt:
+      "Marina de Itajaí ao entardecer com lanchas e veleiros atracados em águas calmas",
   },
   {
     slug: "consorcios",
@@ -782,8 +795,9 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Consórcios.",
     relacionadas: ["residencial", "automovel", "nautico"],
-    fotoPlaceholder:
-      "[FOTO: casal brasileiro conversando à mesa sobre planos da casa nova com luz natural]",
+    heroImage: "/images/seguros/consorcios.jpg",
+    heroImageAlt:
+      "Casal brasileiro planejando conquistas à mesa com caderno e café em casa",
   },
 ];
 
