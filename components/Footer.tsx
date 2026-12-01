@@ -3,18 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
-import { SectionWaves } from "@/components/SectionWaves";
 import { CopyrightYear } from "@/components/CopyrightYear";
 
 export function Footer() {
   return (
     <footer className="relative overflow-hidden bg-verde-escuro text-creme">
-      <SectionWaves
-        variant="gold"
-        position="footer"
-        className="pointer-events-none absolute inset-x-0 top-0 h-40 opacity-55"
-      />
-
       <div className="relative z-10 mx-auto max-w-7xl px-4 pt-14 pb-10 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 border-b border-dourado-areia/20 pb-12 md:grid-cols-2 lg:grid-cols-3">
           <div className="space-y-4">

@@ -2,7 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
-import { SectionWaves } from "@/components/SectionWaves";
 
 const GOLD_BUTTON_CLASS =
   "inline-flex w-full items-center justify-center gap-2 rounded-lg bg-dourado-areia px-6 py-3.5 text-sm font-bold text-verde-escuro transition-colors hover:bg-creme sm:w-auto";
@@ -24,11 +23,6 @@ export function CTASection({
 }: CTASectionProps) {
   return (
     <section className="relative overflow-hidden bg-verde-profundo py-16 text-branco sm:py-20">
-      <SectionWaves
-        variant="gold"
-        position="footer"
-        className="absolute inset-x-0 bottom-0 h-44 opacity-80"
-      />
       <div className="relative z-10 mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
         <span className="inline-block text-xs font-semibold tracking-widest text-dourado-areia uppercase">
           Atendimento consultivo
