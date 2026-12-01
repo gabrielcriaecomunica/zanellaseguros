@@ -227,12 +227,6 @@ export function Header() {
             )}
           </div>
 
-          <Link href="/empresas" className={navLinkClass("/empresas")}>
-            Para empresas
-          </Link>
-          <Link href="/nautico" className={navLinkClass("/nautico")}>
-            Náutico
-          </Link>
           <Link href="/contato" className={navLinkClass("/contato")}>
             Contato
           </Link>
@@ -332,18 +326,6 @@ export function Header() {
               )}
             </div>
 
-            <Link
-              href="/empresas"
-              className="block rounded-lg px-3 py-2.5 text-base font-medium text-verde-profundo hover:bg-creme"
-            >
-              Para empresas
-            </Link>
-            <Link
-              href="/nautico"
-              className="block rounded-lg px-3 py-2.5 text-base font-medium text-verde-profundo hover:bg-creme"
-            >
-              Náutico
-            </Link>
             <Link
               href="/contato"
               className="block rounded-lg px-3 py-2.5 text-base font-medium text-verde-profundo hover:bg-creme"
