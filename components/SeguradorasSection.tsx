@@ -39,6 +39,7 @@ export function SeguradorasSection({
                   alt={seg.nome}
                   width={seg.width}
                   height={seg.height}
+                  unoptimized={seg.logo.endsWith(".svg")}
                   className="h-20 w-full max-w-[165px] object-contain sm:h-24 sm:max-w-[195px]"
                 />
               </div>
