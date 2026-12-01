@@ -33,13 +33,13 @@ export function SeguradorasSection({
         <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:gap-6">
           {EMPRESA.seguradorasParceiras.map((seg, index) => (
             <RevealOnScroll key={seg.nome} delayMs={index * 50}>
-              <div className="flex h-28 items-center justify-center rounded-xl border border-borda-sutil bg-branco px-5 py-4 transition-shadow hover:shadow-xs">
+              <div className="flex h-32 items-center justify-center rounded-xl border border-borda-sutil bg-branco px-5 py-4 transition-shadow hover:shadow-xs sm:h-36">
                 <Image
                   src={seg.logo}
                   alt={seg.nome}
                   width={seg.width}
                   height={seg.height}
-                  className="max-h-14 w-auto object-contain"
+                  className="h-20 w-full max-w-[165px] object-contain sm:h-24 sm:max-w-[195px]"
                 />
               </div>
             </RevealOnScroll>
