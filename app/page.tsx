@@ -357,7 +357,47 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. DESTAQUE CONSÓRCIOS E FINANCIAMENTOS */}
+      {/* 6. TRADIÇÃO E DUAS GERAÇÕES (SEÇÃO ÚNICA, SEM FOTOS) */}
+      <section className="bg-creme py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <RevealOnScroll>
+            <div className="max-w-3xl">
+              <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
+                Tradição e continuidade
+              </span>
+              <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
+                <AnosEmpresa /> anos, duas gerações
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-texto-suave">
+                Desde 1992, a Zanella Seguros acompanha famílias e empresas em
+                Itajaí, Balneário Camboriú, Itapema e em toda Santa Catarina,
+                atuando como Corretora Parceira da Lojacorr Seguros para atender
+                clientes em todo o Brasil.
+              </p>
+            </div>
+          </RevealOnScroll>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
+            {EMPRESA.corretores.map((corretor, index) => (
+              <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
+                <CorretorCard {...corretor} tone="white" />
+              </RevealOnScroll>
+            ))}
+          </div>
+
+          <div className="mt-10 flex justify-center">
+            <Link
+              href="/sobre"
+              className="inline-flex items-center gap-2 rounded-lg border border-verde-profundo/30 bg-branco px-6 py-3 text-sm font-semibold text-verde-profundo transition-colors hover:bg-verde-profundo hover:text-branco"
+            >
+              <span>Conhecer nossa história completa</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. DESTAQUE CONSÓRCIOS E FINANCIAMENTOS */}
       <section className="relative flex min-h-[500px] items-center overflow-hidden bg-verde-escuro py-16 text-branco sm:min-h-[560px] sm:py-24">
         <Image
           src="/images/seguros/consorcios.jpg"
@@ -437,46 +477,6 @@ export default function HomePage() {
                 <span>Falar com um especialista</span>
               </a>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. TRADIÇÃO E DUAS GERAÇÕES (SEÇÃO ÚNICA, SEM FOTOS) */}
-      <section className="bg-creme py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <RevealOnScroll>
-            <div className="max-w-3xl">
-              <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
-                Tradição e continuidade
-              </span>
-              <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
-                <AnosEmpresa /> anos, duas gerações
-              </h2>
-              <p className="mt-3 text-base leading-relaxed text-texto-suave">
-                Desde 1992, a Zanella Seguros acompanha famílias e empresas em
-                Itajaí, Balneário Camboriú, Itapema e em toda Santa Catarina,
-                atuando como Corretora Parceira da Lojacorr Seguros para atender
-                clientes em todo o Brasil.
-              </p>
-            </div>
-          </RevealOnScroll>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
-            {EMPRESA.corretores.map((corretor, index) => (
-              <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
-                <CorretorCard {...corretor} tone="white" />
-              </RevealOnScroll>
-            ))}
-          </div>
-
-          <div className="mt-10 flex justify-center">
-            <Link
-              href="/sobre"
-              className="inline-flex items-center gap-2 rounded-lg border border-verde-profundo/30 bg-branco px-6 py-3 text-sm font-semibold text-verde-profundo transition-colors hover:bg-verde-profundo hover:text-branco"
-            >
-              <span>Conhecer nossa história completa</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
           </div>
         </div>
       </section>
