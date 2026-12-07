@@ -87,10 +87,7 @@ export default function PoliticaPrivacidadePage() {
               </a>{" "}
               ou pelo telefone {EMPRESA.telefone}.
             </p>
-            <p className="mt-2 text-xs text-texto-suave">
-              [CONFIRMAR COM A ZANELLA: nome ou canal específico do encarregado
-              de dados (DPO), se houver]
-            </p>
+            {/* TODO: confirmar com a Zanella nome ou canal específico do encarregado de dados (DPO), se houver. */}
           </div>
         </div>
       </section>

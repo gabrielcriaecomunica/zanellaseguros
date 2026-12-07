@@ -1,3 +1,5 @@
+export const SHOW_PETLOVE = false; // TODO: a Zanella vai confirmar com a Petlove.
+
 export type PerfilSeguro =
   | "familia"
   | "empresa"
@@ -11,11 +13,15 @@ export type IconeModalidade =
   | "heart-pulse"
   | "plane"
   | "bike"
+  | "smartphone"
+  | "paw-print"
   | "building-2"
   | "building"
   | "briefcase"
   | "shield-check"
   | "file-check-2"
+  | "users"
+  | "calendar-check"
   | "anchor"
   | "compass";
 
@@ -67,7 +73,7 @@ export const PERFIS_SEGURO: {
     id: "mar",
     titulo: "Para o mar",
     subtitulo:
-      "Atenção dedicada à cultura náutica de Itajaí e Balneário Camboriú, de embarcações de lazer a operações no litoral.",
+      "Atenção dedicada à cultura náutica do litoral catarinense, de embarcações de lazer a operações no litoral.",
   },
   {
     id: "planejamento",
@@ -91,7 +97,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     resumoCard:
       "Tranquilidade para dirigir na cidade, na estrada e na alta temporada do litoral.",
     aberturaCotidiano:
-      "Quem circula pela região entre Itajaí e Balneário Camboriú sabe como o trânsito muda ao longo do ano, principalmente na alta temporada e nos acessos portuários. Mais do que proteger o veículo, o Seguro Automóvel cuida da sua mobilidade e da relação com terceiros no dia a dia.",
+      "Quem circula entre Itajaí, Balneário Camboriú, Itapema e o litoral catarinense sabe como o trânsito muda ao longo do ano, principalmente na alta temporada e nos acessos portuários. Mais do que proteger o veículo, o Seguro Automóvel cuida da sua mobilidade e da relação com terceiros no dia a dia.",
     subtitulo:
       "Orientação clara para escolher franquia, limites para terceiros e assistências que realmente fazem sentido para o seu uso.",
     paraQuem: [
@@ -108,7 +114,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     ],
     ressalvaCoberturas: RESSALVA_PADRAO,
     porqueCorretora: [
-      "Comparamos condições entre diferentes seguradoras parceiras da rede Lojacorr, equilibrando prêmio, franquia e cobertura para terceiros.",
+      "Comparamos condições entre diferentes seguradoras como Corretora Parceira da Lojacorr Seguros, equilibrando prêmio, franquia e cobertura para terceiros.",
       "Ajudamos a preencher o perfil de uso corretamente, evitando divergências que possam gerar dúvidas no futuro.",
       "Acompanhamos renovações anuais para ajustar valores e coberturas quando sua rotina muda.",
     ],
@@ -122,11 +128,6 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
         pergunta: "Como escolher entre franquia normal e reduzida?",
         resposta:
           "A decisão depende da diferença no valor do seguro e do quanto você prefere assumir em um eventual reparo parcial. Na conversa consultiva, mostramos os dois cenários lado a lado para você decidir com clareza.",
-      },
-      {
-        pergunta: "Outras pessoas da família podem dirigir o carro segurado?",
-        resposta:
-          "Em geral, sim, desde que o perfil dos condutores habituais e eventuais esteja alinhado às regras da seguradora escolhida. Orientamos esse preenchimento antes da contratação.",
       },
       {
         pergunta: "Posso revisar um seguro que já tenho em outra corretora?",
@@ -376,7 +377,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     resumoCard:
       "Proteção para bicicletas urbanas, de estrada, mountain bike ou elétricas.",
     aberturaCotidiano:
-      "Pedalar pela Beira-Rio em Itajaí, pela orla de Balneário Camboriú ou pelas trilhas da região faz parte da rotina de muita gente. Hoje uma bicicleta de qualidade representa um investimento importante, seja para esporte, lazer ou mobilidade diária.",
+      "Pedalar pela Beira-Rio em Itajaí, pela orla de Balneário Camboriú, por Itapema ou pelas trilhas da região faz parte da rotina de muita gente. Hoje uma bicicleta de qualidade representa um investimento importante, seja para esporte, lazer ou mobilidade diária.",
     subtitulo:
       "Coberturas pensadas para o equipamento, transporte e pedaladas em treinos, lazer ou provas.",
     paraQuem: [
@@ -420,6 +421,115 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
       "Ciclista pedalando em ciclovia litorânea brasileira ao amanhecer",
   },
   {
+    slug: "celular",
+    nome: "Seguro Celular / Smartphone",
+    nomeCurto: "Celular",
+    perfil: "familia",
+    perfilLabel: "Para você e sua família",
+    icone: "smartphone",
+    resumoCard:
+      "Cobertura para roubo, furto e danos acidentais, como quebra de tela e contato com líquidos, conforme o plano contratado. Assim você não fica sem o aparelho que usa todo dia.",
+    aberturaCotidiano:
+      "O celular concentra banco, trabalho, fotos da família, rotas e contato com quem você precisa. Um descuido no dia a dia, uma queda ou um furto podem interromper sua rotina de trabalho e gerar um gasto inesperado alto.",
+    subtitulo:
+      "Proteção para smartphones novos ou usados contra roubo, furto e danos físicos, com atendimento prático.",
+    paraQuem: [
+      "Quem utiliza o smartphone como ferramenta diária de trabalho, atendimento e gestão financeira.",
+      "Pessoas que circulam com frequência em viagens, transporte, praia ou eventos.",
+      "Famílias que desejam proteger aparelhos de alto valor contra quedas, quebra de tela e contato com líquidos.",
+    ],
+    oQueProtege: [
+      "Cobertura para roubo e furto qualificado do aparelho, conforme os critérios do plano contratado.",
+      "Proteção para danos físicos acidentais, incluindo quebra de tela e contato com líquidos, nas modalidades que oferecem essa cobertura.",
+      "Cobertura para danos elétricos e oscilação de energia durante o carregamento, conforme condições da apólice.",
+      "Opções com extensão de cobertura em viagens internacionais, de acordo com a seguradora.",
+    ],
+    ressalvaCoberturas: RESSALVA_PADRAO,
+    porqueCorretora: [
+      "Explicamos claramente as diferenças entre planos que cobrem apenas roubo e furto e planos completos com danos acidentais e líquidos.",
+      "Conferimos documentação aceita na contratação (nota fiscal nacional ou internacional e critérios de tempo de uso do aparelho).",
+      "Esclarecemos franquias, regras de acionamento e prazos de reposição antes de você contratar.",
+    ],
+    faqs: [
+      {
+        pergunta: "O seguro cobre furto simples ou apenas roubo e furto qualificado?",
+        resposta:
+          "Isso varia conforme a seguradora e o plano escolhido. Apresentamos os limites exatos de cada modalidade na cotação para evitar surpresas na hora de acionar o seguro.",
+      },
+      {
+        pergunta: "Aparelhos comprados há algum tempo também podem ser segurados?",
+        resposta:
+          "Sim, muitas seguradoras aceitam aparelhos com até 12 ou 24 meses de compra mediante apresentação de nota fiscal ou comprovação de origem, conforme critério de aceitação.",
+      },
+      {
+        pergunta: "Quebra de tela por queda está sempre incluída?",
+        resposta:
+          "Não necessariamente nos planos básicos. Para incluir quebra acidental e contato com líquidos, avaliamos planos com cobertura para danos físicos.",
+      },
+    ],
+    whatsappMensagem:
+      "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Celular / Smartphone.",
+    relacionadas: ["residencial", "viagem", "automovel"],
+    heroImage: "/images/seguros/celular.jpg",
+    heroImageAlt:
+      "Smartphone sobre mesa de madeira em ambiente residencial iluminado pela manhã",
+  },
+  {
+    slug: "pet",
+    nome: "Plano de Saúde Pet",
+    nomeCurto: "Saúde Pet",
+    perfil: "familia",
+    perfilLabel: "Para você e sua família",
+    icone: "paw-print",
+    resumoCard:
+      "Consultas, vacinas, exames e atendimento de urgência para cães e gatos, numa rede credenciada em todo o Brasil.",
+    aberturaCotidiano:
+      "Cães e gatos fazem parte da família e merecem cuidado preventivo e suporte rápido quando surge uma emergência veterinária. Contar com um plano de saúde pet traz tranquilidade para cuidar do bem-estar do seu companheiro sem sustos no orçamento.",
+    subtitulo:
+      "Atendimento veterinário preventivo e de urgência para cães e gatos, com opções de cobertura conforme a idade e a necessidade do seu pet.",
+    paraQuem: [
+      "Tutores de cães e gatos que querem manter consultas de rotina, exames e vacinas em dia com previsibilidade.",
+      "Famílias que buscam tranquilidade financeira diante de imprevistos, urgências clínicas ou procedimentos cirúrgicos.",
+      "Quem mora ou viaja pelo litoral catarinense e outras regiões do Brasil e deseja acesso à rede credenciada.",
+    ],
+    oQueProtege: [
+      "Consultas veterinárias em horário comercial e atendimentos de urgência e emergência, conforme o plano escolhido.",
+      "Vacinas essenciais e exames laboratoriais ou de imagem para acompanhamento preventivo, segundo a categoria contratada.",
+      "Procedimentos clínicos, cirúrgicos e internações na rede credenciada em todo o Brasil, respeitando carências e limites da apólice ou contrato.",
+      "Orientação para escolha de cobertura adequada para filhotes, adultos ou pets seniores.",
+    ],
+    ressalvaCoberturas:
+      "As coberturas, prazos de carência, limites e disponibilidade de rede credenciada variam conforme o plano e as condições contratadas.",
+    porqueCorretora: [
+      "Comparação clara de carências, abrangência de exames, cirurgias e mensalidade para cada fase de vida do pet.",
+      "Atendimento próximo para tirar dúvidas sobre aceitação por idade, microchipagem e inclusão de mais de um pet.",
+      "Acompanhamento contínuo da Zanella Seguros para apoiar você e sua família sempre que precisar.",
+    ],
+    faqs: [
+      {
+        pergunta: "Existe limite de idade para contratar o Plano de Saúde Pet?",
+        resposta:
+          "Depende do plano escolhido. Existem opções voltadas desde filhotes a partir de poucos meses de vida até planos que aceitam cães e gatos seniores, respeitando regras específicas de carência.",
+      },
+      {
+        pergunta: "O plano cobre atendimento de emergência à noite ou fins de semana?",
+        resposta:
+          "Vários planos incluem atendimento em plantão 24 horas para urgências e emergências dentro da rede credenciada. Verificamos esse ponto com você antes da contratação.",
+      },
+      {
+        pergunta: "Posso usar o plano em outras cidades durante viagens?",
+        resposta:
+          "Sim, planos com rede credenciada nacional permitem atendimento em clínicas e hospitais parceiros em diversas cidades do Brasil, conforme a abrangência contratada.",
+      },
+    ],
+    whatsappMensagem:
+      "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Plano de Saúde Pet.",
+    relacionadas: ["residencial", "vida", "saude"],
+    heroImage: "/images/seguros/pet.jpg",
+    heroImageAlt:
+      "Cão golden retriever e gato em sala iluminada de residência brasileira com sua tutora",
+  },
+  {
     slug: "empresarial",
     nome: "Seguro Empresarial",
     nomeCurto: "Empresarial",
@@ -448,7 +558,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     porqueCorretora: [
       "Visitamos ou analisamos a operação da empresa para evitar lacunas comuns, como subseguro de estoque ou equipamentos não declarados.",
       "Revisamos apólices vigentes para verificar se reformas, ampliações ou novos equipamentos já estão contemplados.",
-      "Buscamos equilíbrio de condições entre diferentes seguradoras pela rede Lojacorr.",
+      "Buscamos equilíbrio de condições entre diferentes seguradoras como Corretora Parceira da Lojacorr Seguros.",
     ],
     faqs: [
       {
@@ -484,7 +594,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     resumoCard:
       "Segurança jurídica e patrimonial para síndicos, administradoras e condomínios residenciais ou comerciais.",
     aberturaCotidiano:
-      "Administrar um condomínio em cidades verticalizadas como Balneário Camboriú e Itajaí exige equilíbrio entre manutenção, convivência e cumprimento da lei. Um Seguro Condomínio bem estruturado protege o patrimônio coletivo e apoia a gestão do síndico.",
+      "Administrar um condomínio no litoral catarinense, em cidades verticalizadas como Balneário Camboriú, Itapema e Itajaí, exige equilíbrio entre manutenção, convivência e cumprimento da lei. Um Seguro Condomínio bem estruturado protege o patrimônio coletivo e apoia a gestão do síndico.",
     subtitulo:
       "Coberturas obrigatórias por lei e proteções complementares para áreas comuns, equipamentos e responsabilidade do síndico.",
     paraQuem: [
@@ -662,7 +772,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     porqueCorretora: [
       "Acompanhamos o cadastro prévio da sua empresa junto às seguradoras para que a emissão de apólices ocorra com agilidade quando surgir um edital ou contrato.",
       "Conferimos minuciosamente as exigências do edital ou do contrato privado para garantir aderência da minuta.",
-      "Estruturamos linhas de crédito junto a diferentes seguradoras pela rede Lojacorr.",
+      "Estruturamos linhas de crédito junto a diferentes seguradoras como Corretora Parceira da Lojacorr Seguros.",
     ],
     faqs: [
       {
@@ -683,10 +793,118 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     ],
     whatsappMensagem:
       "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro Garantia.",
-    relacionadas: ["empresarial", "rc-profissional", "consorcios"],
+    relacionadas: ["empresarial", "rc-profissional", "vida-empresarial"],
     heroImage: "/images/empresas-reuniao-itajai.jpg",
     heroImageAlt:
       "Gestores e consultor analisando contratos empresariais em escritório com vista para o porto de Itajaí",
+  },
+  {
+    slug: "vida-empresarial",
+    nome: "Seguro de Vida Empresarial",
+    nomeCurto: "Vida Empresarial",
+    perfil: "empresa",
+    perfilLabel: "Para sua empresa",
+    icone: "users",
+    resumoCard:
+      "Proteção para seus colaboradores e sócios, com coberturas para morte, invalidez e assistências, conforme a apólice contratada. Um benefício valorizado pela equipe, que também ajuda a cumprir exigências de convenções coletivas, quando aplicável.",
+    aberturaCotidiano:
+      "Cuidar das pessoas que fazem a empresa acontecer fortalece a cultura do negócio, traz segurança para as famílias da equipe e atende às obrigações trabalhistas de convenções coletivas. Com o Seguro de Vida Empresarial, sua empresa protege colaboradores e sócios com organização e simplicidade.",
+    subtitulo:
+      "Soluções em vida em grupo para empresas de diferentes portes, com gestão de movimentação cadastral e aderência a acordos sindicais.",
+    paraQuem: [
+      "Empresas que desejam oferecer um benefício valorizado de proteção para colaboradores e sócios.",
+      "Negócios de comércio, serviços, indústria ou construção civil com obrigatoriedade em convenção coletiva de trabalho.",
+      "Gestores e áreas de RH que buscam atendimento ágil para inclusões, exclusões e conferência anual de apólice.",
+    ],
+    oQueProtege: [
+      "Coberturas para morte natural ou acidental e invalidez permanente total ou parcial por acidente, conforme a apólice contratada.",
+      "Possibilidade de incluir cobertura para doenças graves, diárias por incapacidade temporária ou assistência funeral, conforme a necessidade da empresa.",
+      "Adequação de capitais segurados e assistências segundo os critérios previstos em convenções coletivas de trabalho, quando aplicável.",
+      "Planos flexíveis para equipes pequenas, médias ou grandes, com inclusão opcional de sócios e familiares de acordo com o contrato.",
+    ],
+    ressalvaCoberturas: RESSALVA_PADRAO,
+    porqueCorretora: [
+      "Verificamos a convenção coletiva do sindicato da categoria para garantir que capitais e coberturas atendam corretamente às exigências vigentes.",
+      "Comparamos condições entre diferentes seguradoras como Corretora Parceira da Lojacorr Seguros.",
+      "Acompanhamos a gestão mensal e o atendimento ao RH para qualquer dúvida durante toda a vigência.",
+    ],
+    faqs: [
+      {
+        pergunta: "A partir de quantos colaboradores posso contratar o Seguro de Vida Empresarial?",
+        resposta:
+          "Existem planos a partir de poucos colaboradores, inclusive para micro e pequenas empresas, variando conforme a quantidade de vidas e a seguradora.",
+      },
+      {
+        pergunta: "Como funciona quando entra ou sai um colaborador na empresa?",
+        resposta:
+          "A movimentação de vidas é informada periodicamente no cadastro da apólice. Orientamos sua equipe ou contabilidade sobre prazos e envio dos dados para manter tudo regular.",
+      },
+      {
+        pergunta: "O seguro atende exigências de convenção coletiva de sindicato?",
+        resposta:
+          "Sim. Analisamos a cláusula da convenção coletiva aplicável ao seu segmento e estruturamos uma proposta aderente aos capitais e coberturas exigidos.",
+      },
+    ],
+    whatsappMensagem:
+      "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro de Vida Empresarial.",
+    relacionadas: ["empresarial", "vida", "eventos"],
+    heroImage: "/images/seguros/vida-empresarial.jpg",
+    heroImageAlt:
+      "Equipe corporativa brasileira caminhando e conversando em corredor de escritório iluminado",
+  },
+  {
+    slug: "eventos",
+    nome: "Seguro de Eventos",
+    nomeCurto: "Eventos",
+    perfil: "empresa",
+    perfilLabel: "Para sua empresa",
+    icone: "calendar-check",
+    resumoCard:
+      "Proteção para festas, feiras, shows, congressos e eventos corporativos: responsabilidade civil com o público e terceiros, danos a equipamentos e cancelamento do evento, conforme as condições contratadas.",
+    aberturaCotidiano:
+      "Quem organiza ou patrocina um evento coordena fornecedores, público, equipamentos de som, luz e prazos apertados. Um imprevisto climático, estrutural ou um acidente com terceiros pode comprometer o orçamento e a responsabilidade dos organizadores.",
+    subtitulo:
+      "Coberturas sob medida para produtores, empresas patrocinadoras, casas de eventos e organizadores de congressos, feiras e confraternizações.",
+    paraQuem: [
+      "Produtoras de festas, shows, festivais, corridas e eventos culturais ou esportivos.",
+      "Empresas que promovem feiras, exposições, convenções e confraternizações corporativas.",
+      "Organizadores que precisam comprovar apólice de responsabilidade civil para liberação de espaços, municípios ou patrocinadores.",
+    ],
+    oQueProtege: [
+      "Responsabilidade Civil do organizador para danos materiais e corporais causados ao público, participantes e terceiros durante montagem, realização e desmontagem, conforme a apólice contratada.",
+      "Proteção para equipamentos de som, iluminação, painéis, cenografia e estruturas temporárias utilizadas no evento.",
+      "Possibilidade de contratação de cobertura para cancelamento ou adiamento de evento e acidentes pessoais para equipe e convidados, segundo o plano escolhido.",
+      "Adequação de limites para exigências específicas de locais de realização, estandes e contratos com fornecedores.",
+    ],
+    ressalvaCoberturas: RESSALVA_PADRAO,
+    porqueCorretora: [
+      "Analisamos cronograma de montagem, realização, desmontagem, estimativa de público e exigências do espaço antes de emitir a cotação.",
+      "Explicamos em termos objetivos os limites de responsabilidade civil e regras de aceitação para cancelamento ou equipamentos.",
+      "Atendemos com agilidade para não atrasar cronogramas de alvarás, contratos e autorizações.",
+    ],
+    faqs: [
+      {
+        pergunta: "Com quanto tempo de antecedência preciso contratar o Seguro de Eventos?",
+        resposta:
+          "O ideal é iniciar a cotação assim que datas, local e formato do evento estiverem definidos, especialmente quando houver cobertura de cancelamento ou exigência contratual do espaço.",
+      },
+      {
+        pergunta: "Eventos corporativos de um dia também podem ser segurados?",
+        resposta:
+          "Sim. Existem apólices pontuais para congressos, feiras, palestras e confraternizações de curta duração, incluindo montagem e desmontagem.",
+      },
+      {
+        pergunta: "O seguro cobre equipamentos alugados de terceiros?",
+        resposta:
+          "Conforme as condições contratadas, é possível incluir cobertura específica para equipamentos móveis ou estacionários declarados durante o evento.",
+      },
+    ],
+    whatsappMensagem:
+      "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre Seguro de Eventos.",
+    relacionadas: ["empresarial", "rc-profissional", "vida-empresarial"],
+    heroImage: "/images/seguros/eventos.jpg",
+    heroImageAlt:
+      "Montagem elegante de evento corporativo e espaço de conferência iluminado ao entardecer no Brasil",
   },
   {
     slug: "nautico",
@@ -702,10 +920,10 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
     subtitulo:
       "Atendimento próximo de quem vive no polo náutico do Sul do país, para embarcações de lazer e passeios.",
     destaqueLitoral:
-      "Itajaí e Balneário Camboriú reúnem algumas das principais marinas, estaleiros e rotas de navegação do Brasil. Estar aqui desde 1991 nos aproxima da realidade de proprietários, marinheiros e gestores náuticos.",
+      "O litoral catarinense reúne algumas das principais marinas, estaleiros e rotas de navegação do Brasil. Estar aqui desde 1992 nos aproxima da realidade de proprietários, marinheiros e gestores náuticos.",
     paraQuem: [
       "Proprietários de lanchas, iates, veleiros e motos aquáticas (jet skis) de uso particular.",
-      "Embarcações atracadas em marinas, iate clubes ou vagas secas de Itajaí, Balneário Camboriú e região.",
+      "Embarcações atracadas em marinas, iate clubes ou vagas secas de Itajaí, Balneário Camboriú, Itapema e de todo o litoral catarinense.",
       "Quem busca proteção tanto durante a navegação em águas brasileiras quanto em guarda na marina e transporte terrestre.",
     ],
     oQueProtege: [
@@ -771,7 +989,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
       "Planejamento programado com taxa de administração definida em contrato, sem cobrança de juros bancários.",
       "Possibilidade de contemplação por sorteio ou oferta de lances, conforme as regras do grupo e da administradora.",
       "Poder de compra à vista na hora da utilização da carta de crédito aprovada.",
-      "Diversidade de prazos e valores por meio das administradoras parceiras da rede Lojacorr.",
+      "Diversidade de prazos e valores por meio das administradoras parceiras e de nossa atuação como Corretora Parceira da Lojacorr Seguros.",
     ],
     ressalvaCoberturas:
       "As regras de contemplação, lances, reajustes e utilização de crédito variam conforme o grupo, a administradora e as condições contratadas.",
@@ -792,7 +1010,7 @@ export const MODALIDADES_SEGURO: ModalidadeSeguro[] = [
           "Muitos grupos oferecem seguro prestamista opcional ou previsto em regulamento. Explicamos todos os itens da parcela antes da assinatura.",
       },
       {
-        pergunta: "Posso usar consórcio para imóveis em Itajaí, Balneário Camboriú ou outras cidades?",
+        pergunta: "Posso usar consórcio para imóveis em Itajaí, Balneário Camboriú, Itapema ou outras cidades?",
         resposta:
           "Sim. A carta de crédito imobiliário pode ser utilizada para aquisição em todo o território nacional, respeitando os critérios da administradora.",
       },

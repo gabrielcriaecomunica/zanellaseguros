@@ -20,7 +20,9 @@ export function InsuranceCard({
       href={
         modalidade.slug === "nautico"
           ? "/nautico"
-          : `/seguros/${modalidade.slug}`
+          : modalidade.slug === "consorcios"
+            ? "/consorcios"
+            : `/seguros/${modalidade.slug}`
       }
       className={`group flex h-full flex-col justify-between rounded-xl border border-borda-sutil p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-verde-profundo/35 hover:shadow-sm ${
         tone === "cream" ? "bg-creme-suave" : "bg-branco"

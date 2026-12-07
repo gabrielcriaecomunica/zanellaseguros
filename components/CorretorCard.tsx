@@ -1,13 +1,10 @@
 import React from "react";
-import Image from "next/image";
+import { SectionWaves } from "@/components/SectionWaves";
 
 interface CorretorCardProps {
   nome: string;
   cargo: string;
   frase: string;
-  foto: string;
-  fotoAlt: string;
-  fotoPosition?: string;
   tone?: "white" | "cream";
 }
 
@@ -15,35 +12,29 @@ export function CorretorCard({
   nome,
   cargo,
   frase,
-  foto,
-  fotoAlt,
-  fotoPosition = "object-center",
   tone = "cream",
 }: CorretorCardProps) {
   return (
     <article
-      className={`flex flex-col gap-6 rounded-2xl border border-borda-sutil p-6 sm:flex-row sm:items-center ${
+      className={`relative overflow-hidden rounded-2xl border border-borda-sutil p-6 sm:p-8 ${
         tone === "white" ? "bg-branco" : "bg-creme-suave"
       }`}
     >
-      <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden rounded-xl border border-borda-sutil bg-creme sm:w-44">
-        <Image
-          src={foto}
-          alt={fotoAlt}
-          fill
-          sizes="(max-width: 640px) 100vw, 176px"
-          className={`object-cover ${fotoPosition}`}
-        />
-      </div>
-      <div>
+      <div className="relative z-10 max-w-2xl">
+        <div className="mb-3 h-1 w-10 rounded-full bg-dourado-areia" />
         <h3 className="text-xl font-bold text-verde-profundo">{nome}</h3>
         <p className="mt-1 text-xs font-semibold tracking-wider text-texto-suave uppercase">
           {cargo}
         </p>
-        <p className="mt-4 text-sm leading-relaxed font-light italic text-texto">
+        <blockquote className="mt-4 text-sm leading-relaxed italic text-verde-profundo sm:text-base">
           &ldquo;{frase}&rdquo;
-        </p>
+        </blockquote>
       </div>
+      <SectionWaves
+        variant="gold"
+        position="backdrop"
+        className="pointer-events-none absolute -right-8 -bottom-6 h-28 w-44 opacity-25"
+      />
     </article>
   );
 }

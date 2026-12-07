@@ -5,15 +5,15 @@ import {
   Anchor,
   ArrowRight,
   CheckCircle2,
+  Compass,
   MessageCircle,
   Quote,
 } from "lucide-react";
 import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
+import { AnosEmpresa } from "@/components/AnosEmpresa";
 import { SectionWaves } from "@/components/SectionWaves";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { SegurosTabs } from "@/components/SegurosTabs";
-import { Timeline } from "@/components/Timeline";
-import { PhotoPlaceholder } from "@/components/PhotoPlaceholder";
 import { CorretorCard } from "@/components/CorretorCard";
 import { SeguradorasSection } from "@/components/SeguradorasSection";
 import { LocalizacaoSection } from "@/components/LocalizacaoSection";
@@ -30,7 +30,7 @@ const PASSOS_CONSULTIVOS = [
     numero: "02",
     titulo: "Análise e comparação entre seguradoras",
     descricao:
-      "Como corretora independente da rede Lojacorr, comparamos alternativas das principais seguradoras do país sem empurrar um único produto.",
+      "Como Corretora Parceira da Lojacorr Seguros, comparamos alternativas das principais seguradoras do país sem empurrar um único produto.",
   },
   {
     numero: "03",
@@ -93,12 +93,13 @@ export default function HomePage() {
             </p>
 
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-creme/90 sm:text-base lg:hidden">
-              Atendimento humano e independente em Itajaí, Balneário Camboriú e
-              todo o Brasil. Conectamos duas gerações da mesma família com a
-              força das principais seguradoras do país.
+              Atendimento humano e independente em Itajaí, Balneário Camboriú,
+              Itapema, em toda Santa Catarina e no Brasil. Conectamos duas
+              gerações da mesma família com a força das principais seguradoras
+              do país.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 lg:mt-6">
+            <div className="mt-8 flex flex-col flex-wrap gap-3 sm:flex-row sm:items-center sm:gap-4 lg:mt-6">
               <a
                 href={buildWhatsAppUrl()}
                 target="_blank"
@@ -123,6 +124,17 @@ export default function HomePage() {
                   aria-hidden="true"
                 />
               </Link>
+              <Link
+                href="/consorcios"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-dourado-areia/65 bg-verde-escuro/55 px-6 py-3.5 text-sm font-semibold text-branco backdrop-blur-xs transition-colors hover:bg-verde-profundo"
+              >
+                <span>Consórcios e Financiamentos</span>
+                <ArrowRight
+                  className="h-4 w-4 text-dourado-areia"
+                  strokeWidth={1.75}
+                  aria-hidden="true"
+                />
+              </Link>
             </div>
           </div>
         </div>
@@ -141,9 +153,11 @@ export default function HomePage() {
               aria-hidden="true"
             />
             <div>
-              <p className="text-base font-bold text-verde-profundo">35 anos</p>
+              <p className="text-base font-bold text-verde-profundo">
+                <AnosEmpresa /> anos
+              </p>
               <p className="text-xs text-texto-suave">
-                De história desde 1991 em Itajaí/SC
+                De história desde 1992 em Itajaí/SC
               </p>
             </div>
           </div>
@@ -172,10 +186,10 @@ export default function HomePage() {
             />
             <div>
               <p className="text-base font-bold text-verde-profundo">
-                Rede Lojacorr
+                Lojacorr Seguros
               </p>
               <p className="text-xs text-texto-suave">
-                Corretora independente desde 2010
+                Corretora Parceira da Lojacorr Seguros desde 2010
               </p>
             </div>
           </div>
@@ -191,7 +205,7 @@ export default function HomePage() {
                 Todo o Brasil
               </p>
               <p className="text-xs text-texto-suave">
-                Raízes em Itajaí e Balneário Camboriú
+                Raízes no litoral catarinense
               </p>
             </div>
           </div>
@@ -304,8 +318,8 @@ export default function HomePage() {
             </span>
 
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-branco sm:text-4xl">
-              Da marina à travessia, atenção dedicada a quem vive o mar de
-              Itajaí e Balneário Camboriú
+              Da marina à travessia, atenção dedicada a quem vive o mar do
+              litoral catarinense
             </h2>
 
             <p className="mt-4 text-base font-light italic text-creme sm:text-lg">
@@ -343,95 +357,111 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. HISTÓRIA + MINI LINHA DO TEMPO (MOBILE) */}
-      <section className="bg-creme py-16 sm:py-24 lg:hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <RevealOnScroll>
-                <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
-                  Tradição e continuidade
-                </span>
-                <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
-                  35 anos protegendo o que importa
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-texto-suave">
-                  Desde 1991, a Zanella Seguros acompanha famílias e empresas em
-                  Itajaí e Balneário Camboriú, unindo proximidade humana e a
-                  estrutura da rede {EMPRESA.redeParceira} para atender clientes
-                  em todo o Brasil.
+      {/* 6. DESTAQUE CONSÓRCIOS E FINANCIAMENTOS */}
+      <section className="relative flex min-h-[500px] items-center overflow-hidden bg-verde-escuro py-16 text-branco sm:min-h-[560px] sm:py-24">
+        <Image
+          src="/images/seguros/consorcios.jpg"
+          alt="Casal brasileiro planejando conquistas à mesa em ambiente residencial iluminado"
+          fill
+          sizes="100vw"
+          className="object-cover object-[70%_center] sm:object-center"
+        />
+
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-verde-escuro/60 sm:bg-transparent sm:bg-gradient-to-r sm:from-verde-escuro/95 sm:via-verde-profundo/82 sm:to-verde-profundo/25"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-t from-verde-escuro/75 via-transparent to-verde-escuro/35 sm:hidden"
+        />
+
+        <SectionWaves
+          variant="gold"
+          position="hero"
+          className="absolute inset-x-0 bottom-0 z-10 h-44 opacity-80 sm:h-52"
+        />
+
+        <div className="relative z-20 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-dourado-areia/55 bg-verde-escuro/70 px-3.5 py-1 text-xs font-semibold tracking-widest text-dourado-areia uppercase backdrop-blur-xs">
+              <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>CONSÓRCIOS E FINANCIAMENTOS</span>
+            </span>
+
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-branco sm:text-4xl">
+              Quer conquistar um bem? Temos o caminho certo para você.
+            </h2>
+
+            <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border border-dourado-areia/35 bg-verde-escuro/70 p-5 backdrop-blur-xs">
+                <h3 className="text-lg font-bold text-dourado-areia">
+                  Consórcio
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-creme/95">
+                  Sem juros, ideal para quem pode planejar. Temos grupos com
+                  histórico de contemplação rápida.
                 </p>
-                <div className="mt-6">
-                  <PhotoPlaceholder
-                    label="[FOTO REAL: fachada ou espaço de atendimento do escritório da Zanella Seguros na Vila Operária, Itajaí]"
-                    aspect="4/3"
-                  />
-                </div>
-                <div className="mt-6">
-                  <Link
-                    href="/sobre"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-verde-profundo underline decoration-verde-profundo/40 underline-offset-4 hover:decoration-verde-profundo"
-                  >
-                    <span>Conhecer nossa história completa</span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </RevealOnScroll>
-            </div>
-
-            <div className="lg:col-span-7">
-              <Timeline variant="compact" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. CORRETORES (VALCIR E AMANDA - MOBILE) */}
-      <section className="bg-branco py-16 sm:py-24 lg:hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <RevealOnScroll>
-            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-              <div className="max-w-2xl">
-                <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
-                  Quem atende você
-                </span>
-                <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
-                  Duas gerações dedicadas ao mesmo cuidado
-                </h2>
               </div>
+              <div className="rounded-xl border border-dourado-areia/35 bg-verde-escuro/70 p-5 backdrop-blur-xs">
+                <h3 className="text-lg font-bold text-dourado-areia">
+                  Financiamento
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-creme/95">
+                  Para quem precisa do bem agora. Comparamos as condições para
+                  você.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-7 flex flex-wrap gap-3">
               <Link
-                href="/sobre"
-                className="inline-flex items-center gap-2 rounded-lg border border-verde-profundo/25 px-5 py-2.5 text-sm font-semibold text-verde-profundo transition-colors hover:bg-creme"
+                href="/consorcios"
+                className="inline-flex items-center gap-2 rounded-lg bg-dourado-areia px-6 py-3 text-sm font-bold text-verde-escuro shadow-sm transition-colors hover:bg-creme"
               >
-                <span>Conhecer a equipe na página Sobre</span>
+                <span>Conhecer consórcios e financiamentos</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
+              <a
+                href={buildWhatsAppUrl(
+                  "Olá! Vim pelo site e quero conversar sobre consórcio ou financiamento."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-dourado-areia/65 bg-verde-escuro/55 px-6 py-3 text-sm font-semibold text-branco backdrop-blur-xs transition-colors hover:bg-verde-profundo"
+              >
+                <MessageCircle
+                  className="h-4 w-4 text-dourado-areia"
+                  aria-hidden="true"
+                />
+                <span>Falar com um especialista</span>
+              </a>
             </div>
-          </RevealOnScroll>
-
-          <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-            {EMPRESA.corretores.map((corretor, index) => (
-              <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
-                <CorretorCard {...corretor} tone="cream" />
-              </RevealOnScroll>
-            ))}
           </div>
         </div>
       </section>
 
-      {/* 6+7 UNIFICADOS NO DESKTOP: 35 ANOS, DUAS GERAÇÕES */}
-      <section className="hidden bg-creme py-20 lg:block">
-        <div className="mx-auto max-w-7xl px-8">
+      {/* 7. TRADIÇÃO E DUAS GERAÇÕES (SEÇÃO ÚNICA, SEM FOTOS) */}
+      <section className="bg-creme py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealOnScroll>
-            <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
-              Tradição e continuidade
-            </span>
-            <h2 className="mt-2 text-4xl font-bold tracking-tight text-verde-profundo">
-              35 anos, duas gerações
-            </h2>
+            <div className="max-w-3xl">
+              <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
+                Tradição e continuidade
+              </span>
+              <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
+                <AnosEmpresa /> anos, duas gerações
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-texto-suave">
+                Desde 1992, a Zanella Seguros acompanha famílias e empresas em
+                Itajaí, Balneário Camboriú, Itapema e em toda Santa Catarina,
+                atuando como Corretora Parceira da Lojacorr Seguros para atender
+                clientes em todo o Brasil.
+              </p>
+            </div>
           </RevealOnScroll>
 
-          <div className="mt-10 grid grid-cols-2 gap-8">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
             {EMPRESA.corretores.map((corretor, index) => (
               <RevealOnScroll key={corretor.nome} delayMs={index * 80}>
                 <CorretorCard {...corretor} tone="white" />
@@ -451,63 +481,59 @@ export default function HomePage() {
         </div>
       </section>
 
-      <SectionWaves
-        variant="green"
-        position="divider"
-        className={SHOW_TESTIMONIALS ? "" : "lg:hidden"}
-      />
-
-      {/* 8. DEPOIMENTOS (OCULTO NO DESKTOP ENQUANTO HOUVER PLACEHOLDERS) */}
-      <section
-        className={`bg-creme-suave py-16 sm:py-24 ${
-          SHOW_TESTIMONIALS ? "" : "lg:hidden"
-        }`}
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <RevealOnScroll>
-            <div className="max-w-2xl">
-              <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
-                Relacionamento de longo prazo
-              </span>
-              <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
-                O que quem caminha conosco costuma compartilhar
-              </h2>
-            </div>
-          </RevealOnScroll>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
-            {EMPRESA.depoimentosPlaceholders.map((dep, index) => (
-              <RevealOnScroll key={dep.id} delayMs={index * 70}>
-                <figure className="flex h-full flex-col justify-between rounded-xl border border-dashed border-verde-profundo/30 bg-branco p-6">
-                  <div>
-                    <Quote
-                      className="h-6 w-6 text-verde-profundo/50"
-                      strokeWidth={1.5}
-                      aria-hidden="true"
-                    />
-                    <blockquote className="mt-4 text-sm leading-relaxed text-texto-suave">
-                      {dep.texto}
-                    </blockquote>
-                  </div>
-                  <figcaption className="mt-6 border-t border-borda-sutil pt-4">
-                    <p className="text-sm font-bold text-verde-profundo">
-                      {dep.autor}
-                    </p>
-                    <p className="text-xs text-texto-suave">{dep.contexto}</p>
-                  </figcaption>
-                </figure>
+      {SHOW_TESTIMONIALS && EMPRESA.depoimentosPlaceholders.length > 0 && (
+        <>
+          <SectionWaves variant="green" position="divider" />
+          <section className="bg-creme-suave py-16 sm:py-24">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <RevealOnScroll>
+                <div className="max-w-2xl">
+                  <span className="text-xs font-semibold tracking-widest text-verde-profundo uppercase">
+                    Relacionamento de longo prazo
+                  </span>
+                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-verde-profundo sm:text-4xl">
+                    O que quem caminha conosco costuma compartilhar
+                  </h2>
+                </div>
               </RevealOnScroll>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* 9. LOCALIZAÇÃO NO GOOGLE MAPS (APENAS MOBILE NA HOME) */}
+              <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+                {EMPRESA.depoimentosPlaceholders.map((dep, index) => (
+                  <RevealOnScroll key={dep.id} delayMs={index * 70}>
+                    <figure className="flex h-full flex-col justify-between rounded-xl border border-dashed border-verde-profundo/30 bg-branco p-6">
+                      <div>
+                        <Quote
+                          className="h-6 w-6 text-verde-profundo/50"
+                          strokeWidth={1.5}
+                          aria-hidden="true"
+                        />
+                        <blockquote className="mt-4 text-sm leading-relaxed text-texto-suave">
+                          {dep.texto}
+                        </blockquote>
+                      </div>
+                      <figcaption className="mt-6 border-t border-borda-sutil pt-4">
+                        <p className="text-sm font-bold text-verde-profundo">
+                          {dep.autor}
+                        </p>
+                        <p className="text-xs text-texto-suave">
+                          {dep.contexto}
+                        </p>
+                      </figcaption>
+                    </figure>
+                  </RevealOnScroll>
+                ))}
+              </div>
+            </div>
+          </section>
+        </>
+      )}
+
+      {/* 8. LOCALIZAÇÃO NO GOOGLE MAPS (APENAS MOBILE NA HOME) */}
       <div className="lg:hidden">
         <LocalizacaoSection />
       </div>
 
-      {/* 10. CTA FINAL */}
+      {/* 9. CTA FINAL */}
       <CTASection />
     </>
   );

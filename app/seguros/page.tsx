@@ -8,7 +8,7 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Seguros e Consórcios",
   description:
-    "Conheça todas as modalidades de seguros e consórcios da Zanella Seguros: automóvel, residencial, vida, saúde, viagem, bike, empresarial, condomínio, RC profissional, cyber, garantia e náutico.",
+    "Conheça todas as modalidades da Zanella Seguros: automóvel, residencial, vida, saúde, viagem, bike, celular, saúde pet, empresarial, condomínio, RC profissional, cyber, garantia, vida empresarial, eventos, náutico, consórcios e financiamentos.",
 };
 
 export default function SegurosHubPage() {
@@ -29,7 +29,7 @@ export default function SegurosHubPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-lg font-light italic text-creme/90">
             Trabalhamos com todas as modalidades e com as principais seguradoras
-            do país por meio da rede Lojacorr.
+            do país como Corretora Parceira da Lojacorr Seguros.
           </p>
         </div>
       </section>

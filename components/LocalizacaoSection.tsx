@@ -23,9 +23,7 @@ export function LocalizacaoSection() {
                 Visite nosso escritório em Itajaí
               </h2>
               <p className="mt-3 text-base leading-relaxed text-texto-suave">
-                Atendimento presencial na Vila Operária, em Itajaí/SC, além de
-                atendimento próximo para Balneário Camboriú e clientes em todo o
-                Brasil.
+                Atendimento presencial em Itajaí e online para todo o Brasil.
               </p>
 
               <ul className="mt-6 space-y-4 text-sm text-texto-suave">

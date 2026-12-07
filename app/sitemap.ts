@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/seguros",
     "/empresas",
     "/nautico",
+    "/consorcios",
     "/contato",
     "/politica-de-privacidade",
   ].map((route) => ({
@@ -22,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const modalidadeRoutes: MetadataRoute.Sitemap = MODALIDADES_SEGURO.filter(
-    (m) => m.slug !== "nautico"
+    (m) => m.slug !== "nautico" && m.slug !== "consorcios"
   ).map((m) => ({
     url: `${baseUrl}/seguros/${m.slug}`,
     lastModified: now,

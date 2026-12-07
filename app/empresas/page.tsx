@@ -3,14 +3,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowRight,
   Building2,
   ClipboardCheck,
   FileSearch,
   MessageCircle,
   ShieldCheck,
 } from "lucide-react";
-import { EMPRESA, buildWhatsAppUrl } from "@/content/empresa";
+import { buildWhatsAppUrl } from "@/content/empresa";
 import { getModalidadesByPerfil } from "@/content/seguros";
 import { SectionWaves } from "@/components/SectionWaves";
 import { InsuranceCard } from "@/components/InsuranceCard";
@@ -19,7 +18,7 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Seguros para Empresas",
   description:
-    "Análise de riscos, revisão de apólices e soluções empresariais da Zanella Seguros para comércios, serviços, condomínios, indústrias e profissionais em Itajaí, Balneário Camboriú e todo o Brasil.",
+    "Análise de riscos, revisão de apólices e soluções empresariais da Zanella Seguros para comércios, serviços, condomínios, indústrias e profissionais em Itajaí, Balneário Camboriú, Itapema, toda Santa Catarina e Brasil.",
 };
 
 const PILARES_EMPRESA = [
@@ -39,7 +38,7 @@ const PILARES_EMPRESA = [
     icon: ShieldCheck,
     titulo: "Independência para comparar seguradoras",
     descricao:
-      "Por meio da rede Lojacorr, estruturamos alternativas com as principais seguradoras do país conforme o porte e o setor da empresa.",
+      "Como Corretora Parceira da Lojacorr Seguros, estruturamos alternativas com as principais seguradoras do país conforme o porte e o setor da empresa.",
   },
 ];
 
@@ -157,51 +156,9 @@ export default function EmpresasPage() {
             {modalidadesEmpresa.map((item) => (
               <InsuranceCard key={item.slug} modalidade={item} />
             ))}
-
-            <article className="flex h-full flex-col justify-between rounded-xl border border-dashed border-verde-profundo/35 bg-creme-suave p-6">
-              <div>
-                <span className="text-[11px] font-semibold tracking-wider text-verde-profundo uppercase">
-                  Benefícios para equipes
-                </span>
-                <h3 className="mt-3 text-lg font-bold text-verde-profundo">
-                  Vida em Grupo e Saúde Empresarial
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-texto-suave">
-                  Soluções voltadas ao cuidado com colaboradores e sócios.{" "}
-                  <span className="font-semibold text-verde-profundo">
-                    [CONFIRMAR COM A ZANELLA: detalhamento de oferta de Vida em
-                    Grupo e Saúde Empresarial]
-                  </span>
-                </p>
-              </div>
-              <div className="mt-5">
-                <a
-                  href={buildWhatsAppUrl(
-                    "Olá! Vim pelo site da Zanella Seguros e quero conversar sobre benefícios e Vida em Grupo para minha empresa."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-verde-profundo"
-                >
-                  <span>Consultar com um corretor</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              </div>
-            </article>
           </div>
 
-          <div className="mt-14 rounded-2xl border border-borda-sutil bg-creme p-6 sm:p-8">
-            <p className="text-sm leading-relaxed text-texto-suave">
-              <strong className="text-verde-profundo">
-                Espaço reservado para empresas atendidas:
-              </strong>{" "}
-              [CONFIRMAR COM A ZANELLA: autorização formal e logotipos de
-              clientes empresariais para exibição institucional]. Enquanto essa
-              confirmação não ocorre, priorizamos apresentar nossas soluções com
-              transparência e foco técnico, contando com a estrutura da rede{" "}
-              {EMPRESA.redeParceira}.
-            </p>
-          </div>
+          {/* TODO: confirmar com a Zanella detalhamento adicional de Saúde Empresarial e autorização formal com logotipos de clientes empresariais antes de exibir. */}
         </div>
       </section>
 

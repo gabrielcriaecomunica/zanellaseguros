@@ -1,8 +1,8 @@
 import React from "react";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Compass, HeartHandshake, ShieldCheck } from "lucide-react";
 import { EMPRESA } from "@/content/empresa";
+import { AnosEmpresa } from "@/components/AnosEmpresa";
 import { SectionWaves } from "@/components/SectionWaves";
 import { Timeline } from "@/components/Timeline";
 import { CorretorCard } from "@/components/CorretorCard";
@@ -13,62 +13,33 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Sobre a Zanella Seguros",
   description:
-    "Conheça a história da Zanella Seguros, corretora fundada em 1991 em Itajaí/SC. Duas gerações da mesma família atuando com independência pela rede Lojacorr.",
+    "Conheça a história da Zanella Seguros, corretora fundada em 1992 em Itajaí/SC. Duas gerações da mesma família atuando com independência como Corretora Parceira da Lojacorr Seguros.",
 };
 
 export default function SobrePage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-verde-escuro text-branco">
-        <Image
-          src="/images/equipe-zanella-escritorio.jpg"
-          alt="Equipe da Zanella Seguros reunida no escritório em Itajaí, com Valcir e Amanda Zanella ao centro"
-          fill
-          priority
-          sizes="100vw"
-          className="hidden object-cover object-bottom md:block"
+      <section className="relative overflow-hidden bg-verde-escuro py-16 text-branco sm:py-24">
+        <SectionWaves
+          variant="gold"
+          position="hero"
+          className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-44 opacity-80 sm:h-48"
         />
 
-        <div
-          aria-hidden="true"
-          className="hidden md:block md:absolute md:inset-0 md:bg-gradient-to-b md:from-verde-escuro md:from-18% md:via-verde-escuro/80 md:via-32% md:to-transparent md:to-50%"
-        />
-
-        <div className="relative z-20 mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 md:pt-14 md:pb-[36vw] lg:pb-[38vw] lg:px-8 xl:pb-[40vw]">
+        <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="inline-block rounded-full border border-dourado-areia/55 bg-verde-escuro/70 px-4 py-1 text-xs font-semibold tracking-widest text-dourado-areia uppercase backdrop-blur-xs">
               Sobre a corretora
             </span>
             <h1 className="mt-4 text-3xl font-bold tracking-tight text-branco sm:text-4xl lg:text-5xl">
-              35 anos construindo confiança entre gerações em Itajaí
+              <AnosEmpresa /> anos construindo confiança entre gerações em Itajaí
             </h1>
             <p className="mt-3 max-w-2xl text-base font-light italic text-creme sm:text-lg">
-              Desde 1991 ao lado de famílias e empresas de Itajaí, Balneário
-              Camboriú e de todo o Brasil.
+              Desde 1992 ao lado de famílias e empresas de Itajaí, Balneário
+              Camboriú, Itapema, de toda Santa Catarina e do Brasil.
             </p>
           </div>
         </div>
-
-        <div className="relative aspect-video w-full md:hidden">
-          <Image
-            src="/images/equipe-zanella-escritorio.jpg"
-            alt="Equipe da Zanella Seguros reunida no escritório em Itajaí, com Valcir e Amanda Zanella ao centro"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-center"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-verde-escuro to-transparent"
-          />
-        </div>
-
-        <SectionWaves
-          variant="gold"
-          position="hero"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-28 opacity-75 md:h-40"
-        />
       </section>
 
       <section className="bg-branco py-16 sm:py-24">
@@ -80,22 +51,23 @@ export default function SobrePage() {
             De corretora familiar a parceira estratégica da sua tranquilidade
           </h2>
           <p className="text-base leading-relaxed text-texto-suave">
-            A Zanella Seguros nasceu em 1991 em Itajaí, Santa Catarina, com um
+            A Zanella Seguros nasceu em 1992 em Itajaí, Santa Catarina, com um
             princípio simples: seguro só faz sentido quando existe confiança
             verdadeira entre quem orienta e quem contrata.
           </p>
           <p className="text-base leading-relaxed text-texto-suave">
-            Em 2010, a corretora ampliou sua atuação ao passar a trabalhar com
-            todos os tipos de seguros e consórcios em parceria com as principais
-            seguradoras do país por meio da {EMPRESA.redeParceira}, uma rede de
-            corretoras independentes. Logo depois, em 2011, Amanda Zanella
-            começou jovem na empresa tendo o pai, Valcir Zanella, como mentor,
-            consolidando a atuação de duas gerações na corretagem.
+            Em 2010, a corretora ampliou sua atuação ao se tornar Corretora
+            Parceira da {EMPRESA.redeParceira}, passando a trabalhar com todos
+            os tipos de seguros e consórcios com as principais seguradoras do
+            país. Logo depois, em 2011, Amanda Zanella começou jovem na empresa
+            tendo o pai, Valcir Zanella, como mentor, consolidando a atuação de
+            duas gerações na corretagem.
           </p>
           <p className="text-base leading-relaxed text-texto-suave">
-            Em 2026, ao completar 35 anos, seguimos com o mesmo compromisso de
-            atendimento próximo no endereço da Vila Operária, atendendo Itajaí,
-            Balneário Camboriú e clientes em diferentes regiões do Brasil.
+            Com <AnosEmpresa /> anos de história, seguimos com o mesmo
+            compromisso de atendimento próximo no endereço da Vila Operária,
+            atendendo Itajaí, Balneário Camboriú, Itapema, toda Santa Catarina e
+            clientes em todo o Brasil.
           </p>
         </div>
       </section>
@@ -178,12 +150,12 @@ export default function SobrePage() {
               O que significa ser uma corretora independente
             </h2>
             <p className="text-base leading-relaxed text-creme/90">
-              Por atuarmos de forma independente e integrarmos a rede{" "}
-              {EMPRESA.redeParceira} desde {EMPRESA.anoLojacorr}, não representamos
-              uma única seguradora. Nosso compromisso está do lado do cliente:
-              ouvimos sua necessidade, comparamos condições entre diferentes
-              companhias e orientamos com clareza qual produto atende melhor ao
-              que você quer proteger.
+              Por atuarmos de forma independente e como Corretora Parceira da{" "}
+              {EMPRESA.redeParceira} desde {EMPRESA.anoLojacorr}, não
+              representamos uma única seguradora. Nosso compromisso está do lado
+              do cliente: ouvimos sua necessidade, comparamos condições entre
+              diferentes companhias e orientamos com clareza qual produto atende
+              melhor ao que você quer proteger.
             </p>
           </div>
         </div>

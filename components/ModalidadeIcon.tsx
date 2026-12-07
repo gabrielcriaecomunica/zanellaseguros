@@ -5,14 +5,18 @@ import {
   Briefcase,
   Building,
   Building2,
+  CalendarCheck,
   Car,
   Compass,
   FileCheck2,
   HeartHandshake,
   HeartPulse,
   Home,
+  PawPrint,
   Plane,
   ShieldCheck,
+  Smartphone,
+  Users,
 } from "lucide-react";
 import type { IconeModalidade } from "@/content/seguros";
 
@@ -44,6 +48,10 @@ export function ModalidadeIcon({
       return <Plane {...props} />;
     case "bike":
       return <Bike {...props} />;
+    case "smartphone":
+      return <Smartphone {...props} />;
+    case "paw-print":
+      return <PawPrint {...props} />;
     case "building-2":
       return <Building2 {...props} />;
     case "building":
@@ -54,6 +62,10 @@ export function ModalidadeIcon({
       return <ShieldCheck {...props} />;
     case "file-check-2":
       return <FileCheck2 {...props} />;
+    case "users":
+      return <Users {...props} />;
+    case "calendar-check":
+      return <CalendarCheck {...props} />;
     case "anchor":
       return <Anchor {...props} />;
     case "compass":

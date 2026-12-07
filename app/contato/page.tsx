@@ -27,8 +27,7 @@ export default function ContatoPage() {
             Vamos conversar com calma sobre o que você precisa
           </h1>
           <p className="mt-4 max-w-2xl text-lg font-light italic text-creme/90">
-            Atendimento presencial em Itajaí e atendimento digital para
-            Balneário Camboriú e todo o Brasil.
+            Atendimento presencial em Itajaí e online para todo o Brasil.
           </p>
         </div>
       </section>

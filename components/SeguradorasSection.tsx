@@ -30,17 +30,17 @@ export function SeguradorasSection({
           </div>
         </RevealOnScroll>
 
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:gap-6">
+        <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
           {EMPRESA.seguradorasParceiras.map((seg, index) => (
             <RevealOnScroll key={seg.nome} delayMs={index * 50}>
-              <div className="flex h-32 items-center justify-center rounded-xl border border-borda-sutil bg-branco px-5 py-4 transition-shadow hover:shadow-xs sm:h-36">
+              <div className="group flex h-24 items-center justify-center rounded-xl border border-borda-sutil bg-branco px-6 py-4 transition-all duration-300 hover:border-verde-profundo/30 hover:shadow-xs sm:h-28">
                 <Image
                   src={seg.logo}
                   alt={seg.nome}
                   width={seg.width}
                   height={seg.height}
                   unoptimized={seg.logo.endsWith(".svg")}
-                  className="h-20 w-full max-w-[165px] object-contain sm:h-24 sm:max-w-[195px]"
+                  className="max-h-10 w-auto max-w-[145px] object-contain opacity-75 grayscale transition-all duration-300 group-hover:opacity-100 group-hover:grayscale-0 sm:max-h-12 sm:max-w-[170px]"
                 />
               </div>
             </RevealOnScroll>
@@ -48,7 +48,7 @@ export function SeguradorasSection({
         </div>
 
         <p className="mt-6 text-center text-xs text-texto-suave">
-          E outras seguradoras da rede {EMPRESA.redeParceira}.
+          E outras seguradoras parceiras da {EMPRESA.redeParceira}.
         </p>
       </div>
     </section>

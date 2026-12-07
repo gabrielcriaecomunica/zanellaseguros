@@ -1,12 +1,23 @@
+export const FOUNDING_YEAR = 1992;
+
+export function getAnosMercado(): number {
+  return new Date().getFullYear() - FOUNDING_YEAR;
+}
+
 export const EMPRESA = {
   nome: "Zanella Seguros",
-  razaoSocial: "Zanella Seguros [CONFIRMAR RAZÃO SOCIAL E CNPJ COM A ZANELLA]",
-  susep: "[CONFIRMAR NÚMERO SUSEP COM A ZANELLA]",
-  anoFundacao: 1991,
-  anosMercado: 35,
+  // TODO: confirmar razão social e CNPJ com a Zanella
+  razaoSocial: "Zanella Seguros",
+  // TODO: confirmar número SUSEP com a Zanella, se voltar a exibir
+  susep: "",
+  anoFundacao: FOUNDING_YEAR,
+  get anosMercado(): number {
+    return getAnosMercado();
+  },
   cidadeSede: "Itajaí/SC",
-  regiaoAtuacao: "Itajaí, Balneário Camboriú e atendimento em todo o Brasil",
-  redeParceira: "Lojacorr",
+  regiaoAtuacao:
+    "Itajaí, Balneário Camboriú, Itapema, toda Santa Catarina e atendimento em todo o Brasil",
+  redeParceira: "Lojacorr Seguros",
   anoLojacorr: 2010,
   telefone: "(47) 3348-4358",
   telefoneHref: "tel:+554733484358",
@@ -39,7 +50,7 @@ export const EMPRESA = {
   },
   siteUrl: "https://www.zanellaseguros.com",
   frasesMarca: {
-    heroEtiqueta: "Corretora de seguros em Itajaí desde 1991",
+    heroEtiqueta: "Corretora de seguros em Itajaí desde 1992",
     heroTitulo: "Proteger não é pensar no pior. É cuidar do que importa.",
     heroApoio:
       "Cuidamos da sua casa, dos seus negócios e das pessoas que você ama.",
@@ -65,12 +76,12 @@ export const EMPRESA = {
     {
       titulo: "Confiabilidade",
       descricao:
-        "Uma história construída desde 1991 em Itajaí, baseada em presença contínua e palavra cumprida.",
+        "Uma história construída desde 1992 em Itajaí, baseada em presença contínua e palavra cumprida.",
     },
     {
       titulo: "Espírito de equipe",
       descricao:
-        "Trabalho próximo entre família, equipe e rede Lojacorr para encontrar o caminho mais adequado.",
+        "Trabalho próximo entre família, equipe e como Corretora Parceira da Lojacorr Seguros para encontrar o caminho mais adequado.",
     },
     {
       titulo: "Satisfação do cliente",
@@ -80,16 +91,16 @@ export const EMPRESA = {
   ],
   linhaDoTempo: [
     {
-      ano: "1991",
+      ano: "1992",
       titulo: "Fundação em Itajaí",
       descricao:
-        "A Zanella Seguros inicia sua história em Itajaí/SC, construindo relacionamentos próximos com famílias e empresas da região.",
+        "A Zanella Seguros inicia sua história em Itajaí/SC, construindo relacionamentos próximos com famílias e empresas do litoral catarinense.",
     },
     {
       ano: "2010",
-      titulo: "Entrada na rede Lojacorr",
+      titulo: "Torna-se Corretora Parceira da Lojacorr Seguros",
       descricao:
-        "A corretora passa a atuar em parceria com a Lojacorr, ampliando o portfólio para todos os tipos de seguros e consórcios com as principais seguradoras do país.",
+        "A corretora passa a atuar como Corretora Parceira da Lojacorr Seguros, ampliando o portfólio para todos os tipos de seguros e consórcios com as principais seguradoras do país.",
     },
     {
       ano: "2011",
@@ -97,87 +108,79 @@ export const EMPRESA = {
       descricao:
         "Amanda Zanella passa a atuar como corretora, iniciando jovem na empresa tendo o pai, Valcir Zanella, como mentor.",
     },
-    {
-      ano: "2026",
-      titulo: "35 anos de história",
-      descricao:
-        "Trinta e cinco anos conectando tradição familiar, atendimento consultivo e visão atual para atender Itajaí, Balneário Camboriú e clientes em todo o Brasil.",
-    },
   ],
+  // TODO: confirmar com a Zanella se algum nome também precisa sair.
   corretores: [
     {
       nome: "Valcir Zanella",
       cargo: "Corretor de Seguros",
       frase:
         "Mais do que apresentar uma apólice, nosso papel é ouvir com atenção para proteger o que cada pessoa construiu.",
-      foto: "/images/valcir-zanella.jpg",
-      fotoAlt:
-        "Valcir Zanella, corretor de seguros, sorrindo em frente ao logotipo da Zanella Seguros no escritório em Itajaí",
-      fotoPosition: "object-[50%_40%]",
     },
     {
       nome: "Amanda Zanella",
       cargo: "Corretora de Seguros (atua desde 2011)",
       frase:
         "Cresci acompanhando o cuidado do meu pai com cada cliente e trago esse mesmo olhar próximo para os novos desafios de proteção.",
-      foto: "/images/amanda-zanella.jpg",
-      fotoAlt:
-        "Amanda Zanella, corretora de seguros, em frente ao logotipo da Zanella Seguros no escritório em Itajaí",
-      fotoPosition: "object-[50%_75%]",
     },
   ],
   seguradorasParceiras: [
     {
-      nome: "Alfa Seguros",
-      logo: "/images/seguradoras/alfa-seguros.png",
-      width: 840,
-      height: 410,
-    },
-    {
-      nome: "MetLife",
-      logo: "/images/seguradoras/metlife.svg",
-      width: 440,
-      height: 490,
-    },
-    {
-      nome: "Tokio Marine Seguradora",
-      logo: "/images/seguradoras/tokio-marine.png",
-      width: 760,
-      height: 620,
-    },
-    {
-      nome: "HDI Seguros",
-      logo: "/images/seguradoras/hdi-seguros.png",
+      nome: "HDI",
+      logo: "/seguradoras/hdi.png",
       width: 662,
       height: 422,
     },
     {
-      nome: "MAPFRE",
-      logo: "/images/seguradoras/mapfre.svg",
+      nome: "Yelum",
+      logo: "/seguradoras/yelum.svg",
+      width: 1000,
+      height: 393,
+    },
+    {
+      nome: "Porto Seguro",
+      logo: "/seguradoras/porto-seguro.svg",
+      width: 138,
+      height: 32,
+    },
+    {
+      nome: "Tokio Marine",
+      logo: "/seguradoras/tokio-marine.png",
+      width: 760,
+      height: 620,
+    },
+    {
+      nome: "Bradesco Seguros",
+      logo: "/seguradoras/bradesco-seguros.svg",
+      width: 500,
+      height: 80,
+    },
+    {
+      nome: "Allianz",
+      logo: "/seguradoras/allianz.svg",
+      width: 400,
+      height: 99,
+    },
+    {
+      nome: "Mapfre",
+      logo: "/seguradoras/mapfre.svg",
       width: 400,
       height: 200,
     },
-  ],
-  depoimentosPlaceholders: [
     {
-      id: "depoimento-1",
-      texto: "[DEPOIMENTO REAL A INSERIR]",
-      autor: "[CONFIRMAR NOME DO CLIENTE]",
-      contexto: "[CONFIRMAR SEGMENTO / CIDADE]",
-    },
-    {
-      id: "depoimento-2",
-      texto: "[DEPOIMENTO REAL A INSERIR]",
-      autor: "[CONFIRMAR NOME DO CLIENTE]",
-      contexto: "[CONFIRMAR SEGMENTO / CIDADE]",
-    },
-    {
-      id: "depoimento-3",
-      texto: "[DEPOIMENTO REAL A INSERIR]",
-      autor: "[CONFIRMAR NOME DO CLIENTE]",
-      contexto: "[CONFIRMAR SEGMENTO / CIDADE]",
+      nome: "Zurich",
+      logo: "/seguradoras/zurich.svg",
+      width: 604,
+      height: 143,
     },
   ],
+  // TODO: inserir depoimentos reais com nome/autorização da Zanella e reativar SHOW_TESTIMONIALS
+  depoimentosPlaceholders: [] as ReadonlyArray<{
+    id: string;
+    texto: string;
+    autor: string;
+    contexto: string;
+  }>,
 } as const;
 
 export function buildWhatsAppUrl(message?: string): string {

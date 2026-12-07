@@ -9,8 +9,9 @@ import {
 import { InsuranceCard } from "@/components/InsuranceCard";
 
 export function SegurosTabs() {
+  const perfisTab = PERFIS_SEGURO.filter((p) => p.id !== "planejamento");
   const [ativo, setAtivo] = useState<PerfilSeguro>("familia");
-  const perfilAtual = PERFIS_SEGURO.find((p) => p.id === ativo)!;
+  const perfilAtual = perfisTab.find((p) => p.id === ativo)!;
   const modalidades = getModalidadesByPerfil(ativo);
 
   return (
@@ -20,7 +21,7 @@ export function SegurosTabs() {
         aria-label="Modalidades de seguro por perfil"
         className="flex flex-wrap gap-2 border-b border-borda-sutil pb-4"
       >
-        {PERFIS_SEGURO.map((perfil) => {
+        {perfisTab.map((perfil) => {
           const isSelected = perfil.id === ativo;
           return (
             <button
@@ -37,7 +38,7 @@ export function SegurosTabs() {
                   : "border border-borda-sutil bg-branco text-texto-suave hover:border-verde-profundo/40 hover:text-verde-profundo"
               }`}
             >
-              {perfil.id === "planejamento" ? "Consórcios" : perfil.titulo}
+              {perfil.titulo}
             </button>
           );
         })}

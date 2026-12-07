@@ -32,7 +32,7 @@ export function Footer() {
             </p>
 
             <p className="inline-block rounded-md border border-dourado-areia/30 bg-verde-profundo/70 px-3 py-1.5 text-xs font-medium text-dourado-areia">
-              Corretora parceira da rede {EMPRESA.redeParceira}
+              Corretora Parceira da {EMPRESA.redeParceira}
             </p>
           </div>
 
@@ -76,6 +76,14 @@ export function Footer() {
                   className="hover:text-branco hover:underline"
                 >
                   Seguro Náutico
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consorcios"
+                  className="hover:text-branco hover:underline"
+                >
+                  Consórcios e Financiamentos
                 </Link>
               </li>
               <li>

@@ -18,11 +18,11 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(EMPRESA.siteUrl),
   title: {
-    default: "Zanella Seguros | Corretora de Seguros em Itajaí desde 1991",
+    default: "Zanella Seguros | Corretora de Seguros em Itajaí desde 1992",
     template: "%s | Zanella Seguros",
   },
   description:
-    "Corretora de seguros independente em Itajaí e Balneário Camboriú com 35 anos de história. Atendimento consultivo para pessoas, famílias, empresas e seguro náutico em todo o Brasil.",
+    "Corretora de seguros, consórcios e financiamentos em Itajaí desde 1992. Atendimento em Balneário Camboriú, Itapema, toda Santa Catarina e no Brasil.",
   openGraph: {
     type: "website",
     locale: "pt_BR",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     siteName: "Zanella Seguros",
     title: "Zanella Seguros | Proteger não é pensar no pior. É cuidar do que importa.",
     description:
-      "Empresa familiar de duas gerações em Itajaí/SC, parceira da rede Lojacorr. Atendimento humano para você, sua família, sua empresa e sua embarcação.",
+      "Empresa familiar de duas gerações em Itajaí/SC, Corretora Parceira da Lojacorr Seguros. Atendimento humano para você, sua família, sua empresa e sua embarcação.",
     images: [
       {
         url: "/images/logo-zanella.png",
@@ -60,8 +60,14 @@ export default function RootLayout({
     image: `${EMPRESA.siteUrl}/images/logo-zanella.png`,
     telephone: "+55-47-3348-4358",
     email: EMPRESA.email,
-    foundingDate: "1991",
-    areaServed: ["Itajaí", "Balneário Camboriú", "Brasil"],
+    foundingDate: "1992",
+    areaServed: [
+      "Itajaí",
+      "Balneário Camboriú",
+      "Itapema",
+      "Santa Catarina",
+      "Brasil",
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: EMPRESA.endereco.logradouro,

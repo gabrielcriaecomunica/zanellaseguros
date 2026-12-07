@@ -1,6 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { MODALIDADES_SEGURO, getModalidadeBySlug } from "@/content/seguros";
 import { ModalidadeTemplate } from "@/components/ModalidadeTemplate";
 
@@ -24,12 +24,15 @@ export async function generateMetadata({
   }
   return {
     title: item.nome,
-    description: `${item.resumoCard} Atendimento consultivo da Zanella Seguros em Itajaí, Balneário Camboriú e todo o Brasil.`,
+    description: `${item.resumoCard} Atendimento consultivo da Zanella Seguros em Itajaí, Balneário Camboriú, Itapema, toda Santa Catarina e Brasil.`,
   };
 }
 
 export default async function ModalidadePage({ params }: ModalidadePageProps) {
   const { modalidade: slug } = await params;
+  if (slug === "consorcios") {
+    redirect("/consorcios");
+  }
   const item = getModalidadeBySlug(slug);
 
   if (!item) {
